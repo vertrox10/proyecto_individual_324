@@ -5,3 +5,5 @@ Por ese motivo, dejo el código completo para que pueda ser revisado y ejecutado
 
 Ejercicio 1: Clasificación de texturas.
 Ejercicio 2: Filtro de suavizado de imágenes.
+
+El ejercicio de unity esta en la rama Unity
